@@ -3,7 +3,7 @@
 >Use Solaris at your own discretion.
 
 ![Status](https://img.shields.io/badge/Status-In_Development-orange)
-![License](https://img.shields.io/badge/License-GPL--3.0-green)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-green.svg)](./LICENSE)
 ![Platform](https://img.shields.io/badge/Platform-Discord-5865F2)
 
 ---
@@ -16,27 +16,36 @@ Solaris is a lightweight modification for Discord's Phoenix client, designed to 
 
 ## Features
 
+- **Integrated Settings** — Manage Solaris directly within Discord.
 - **Plugins** — Extend Discord with additional functionality.
 - **Themes** — Personalize Discord's appearance.
-- **Integrated Settings** — Manage Solaris directly within Discord.
 - **Customization** — Tailor your experience to your preferences.
 - **Extensibility** — Build and share your own plugins and themes.
+
+[Extensive Features Page](./pages/FEATURES.md)
 
 ## Installation
 
 Installation instructions will be available when Solaris is ready for public release.
 
-## Development
-
-Solaris is currently under active development. Features, functionality, and designs are subject to change.
-
 ## Contributing
 
 Contributions, suggestions, feature requests, and bug reports are welcome.
 
+## Support Solaris
+
+Solaris is a free and open-source project.
+If you enjoy using Solaris and would like to
+support its continued development, consider
+leaving a tip or becoming a sponsor.
+
+Your support is greatly appreciated!
+
 ## License
 
-To be announced.
+Solaris is licensed under the GNU General Public License v3.0.
+
+See the [LICENSE](./LICENSE) file for more information.
 
 ## Disclaimer
 
