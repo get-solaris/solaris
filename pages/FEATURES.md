@@ -1,11 +1,6 @@
-[Back to README](../README.md)
+[![Back to README](../assets/back-badge.svg)](../README.md)
 
 ---
-
-<p align="center">
-  <img src="../assets/screenshots/sola010.png" width="400" alt="solaris">
-</p>
-
 
 - **Integrated Settings** — Manage Solaris directly within Discord.
 

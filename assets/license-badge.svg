@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="155" height="34" viewBox="0 0 155 34">
+
+  <rect x="1" y="1" width="153" height="32"
+        rx="6" fill="#161B22" stroke="#30363D"/>
+
+  <g stroke="#FF914D" stroke-width="1.5"
+     stroke-linecap="round" stroke-linejoin="round"
+     fill="none">
+
+    <path d="M20 8 V26 M15 26 H25 M12 12 H28"/>
+    <path d="M14 12 L10 20 H18 Z
+             M26 12 L22 20 H30 Z"/>
+  </g>
+
+  <text x="39" y="21.5"
+        font-family="Arial, sans-serif"
+        font-size="13" font-weight="600"
+        fill="#E6EDF3">License: GPL-3.0</text>
+
+</svg>

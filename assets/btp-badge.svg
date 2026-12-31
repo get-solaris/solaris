@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="330" height="70" viewBox="0 0 330 70">
+
+  <defs>
+    <radialGradient id="core">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="24%" stop-color="#FFF4AE"/>
+      <stop offset="65%" stop-color="#FFAC19"/>
+      <stop offset="100%" stop-color="#FF6500"/>
+    </radialGradient>
+
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#FF7900"
+            stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FF6500"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="border">
+      <stop offset="0%" stop-color="#FF9D26"/>
+      <stop offset="60%" stop-color="#A34A12"/>
+      <stop offset="100%" stop-color="#2B1A10"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="4" y="7" width="322" height="56"
+        rx="8" fill="#09090D"
+        stroke="url(#border)"/>
+
+  <!-- Ambient glow -->
+  <ellipse cx="38" cy="35" rx="42" ry="27"
+           fill="url(#halo)"/>
+
+  <!-- Solar flare -->
+  <path d="M38 10
+           C40 24 47 32 63 35
+           C47 38 40 46 38 60
+           C36 46 29 38 13 35
+           C29 32 36 24 38 10Z"
+        fill="url(#core)"/>
+
+  <!-- Text -->
+  <text x="75" y="40"
+        font-family="Arial, sans-serif"
+        font-size="14"
+        font-weight="bold"
+        letter-spacing="1.2"
+        fill="#FFFFFF">
+    BACK TO TOP
+  </text>
+
+  <!-- Arrow -->
+  <path d="M286 32 L296 22 L306 32 M296 22 V46"
+        fill="none"
+        stroke="#FFB347"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="138" height="34" viewBox="0 0 138 34">
+
+  <rect x="1" y="1" width="136" height="32"
+        rx="6" fill="#161B22" stroke="#30363D"/>
+
+  <path d="M20 25 L12 17
+           C7 10 16 7 20 13
+           C24 7 33 10 28 17Z"
+        stroke="#FF914D" stroke-width="1.5"
+        stroke-linejoin="round" fill="none"/>
+
+  <text x="37" y="21.5"
+        font-family="Arial, sans-serif"
+        font-size="13" font-weight="600"
+        fill="#E6EDF3">Support Solaris</text>
+</svg>

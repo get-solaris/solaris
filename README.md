@@ -9,7 +9,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/logo.png" width="400" alt="solaris">
+  <img src="./assets/logo.png" width="400">
 </p>
 
 Solaris is a lightweight modification for Discord's Phoenix client, designed to extend its functionality through plugins, custom themes, and seamlessly integrated settings. Built with customization and extensibility in mind, Solaris gives you greater control over your Discord experience.
@@ -22,17 +22,23 @@ Solaris is a lightweight modification for Discord's Phoenix client, designed to 
 - **Customization** — Tailor your experience to your preferences.
 - **Extensibility** — Build and share your own plugins and themes.
 
-[Extensive Features Page](./pages/FEATURES.md)
+[![Extensive Features Page](./assets/features-badge.svg)](./pages/FEATURES.md)
 
 ## Installation
+
+[![Download Latest](./assets/download-badge.svg)](https://github.com/get-solaris/solaris/releases/latest)
 
 Installation instructions will be available when Solaris is ready for public release.
 
 ## Contributing
 
+[![Discord](./assets/discord-badge.svg)](https://discord.gg/87XZ8zeUgB)
+
 Contributions, suggestions, feature requests, and bug reports are welcome.
 
 ## Support Solaris
+
+[![Support](./assets/support-badge.svg)](./pages/SUPPORT.md)
 
 Solaris is a free and open-source project.
 If you enjoy using Solaris and would like to
@@ -42,6 +48,8 @@ leaving a tip or becoming a sponsor.
 Your support is greatly appreciated!
 
 ## License
+
+[![LICENSE](./assets/license-badge.svg)](./LICENSE)
 
 Solaris is licensed under the GNU General Public License v3.0.
 
